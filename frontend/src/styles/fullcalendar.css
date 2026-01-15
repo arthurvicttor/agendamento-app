@@ -1,0 +1,14 @@
+.fc {
+  background: #1b1d1e;
+  border-radius: 8px;
+  padding: 10px;
+  color: #6aa2e6;
+}
+
+.fc-day-today {
+  background: #1d1f20 !important;
+}
+
+.fc-event {
+  border-radius: 4px;
+}

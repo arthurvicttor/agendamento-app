@@ -1,0 +1,24 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.card {
+  background: #181a1b;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid var(--border);
+}
+
+.card input,
+textarea {
+  background-color: #3b3b3b;
+  border: none;
+  color: white;
+}

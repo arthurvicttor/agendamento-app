@@ -1,0 +1,67 @@
+/* Layout geral */
+.admin-container {
+  min-height: 100vh;
+  background: #1d2021;
+}
+
+/* Header */
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+}
+
+.admin-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-avatar {
+  width: 36px;
+  height: 36px;
+  background: #4caf50;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Lista */
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+
+/* Card */
+.appointment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+/* Status */
+.appointment-card.pending {
+  border-left: 6px solid orange;
+}
+
+.appointment-card.confirmed {
+  border-left: 6px solid green;
+}
+
+.appointment-card.cancelled {
+  border-left: 6px solid red;
+}
+
+.status {
+  font-weight: bold;
+}

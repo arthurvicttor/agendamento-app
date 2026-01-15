@@ -1,0 +1,9 @@
+.home-header {
+  margin-bottom: 24px;
+}
+
+.booking-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 24px;
+}
